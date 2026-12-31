@@ -32,7 +32,7 @@ public class AppContextListener implements ServletContextListener {
         admin1.put("username", "admin");
         admin1.put("password", "1234");
         admin1.put("name", "R. A. S. Geethma");
-        admin1.put("nic", "198116101395");
+        admin1.put("nic", "215155555555");
         admin1.put("address", "A/184/1,Delwala,Ratnapura");
         admin1.put("mobile", "0786593962");
         admin1.put("dob", "2008-07-21");
